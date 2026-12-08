@@ -27,7 +27,7 @@
 
   <!-- ── ROW 1: 4 stat mini-cards ────────────────────────────────────── -->
   <rect x="36"  y="62" width="168" height="72" rx="8" class="bg-card"/>
-  <text x="120" y="98"  fill="#388bfd"  font-size="30" font-weight="700" text-anchor="middle">22.7</text>
+  <text x="120" y="98"  fill="#388bfd"  font-size="30" font-weight="700" text-anchor="middle">22.2</text>
   <text x="120" y="118" class="t-dim" font-size="9" text-anchor="middle" letter-spacing="2">AVG / WEEK</text>
 
   <rect x="214" y="62" width="168" height="72" rx="8" class="bg-card"/>
@@ -48,9 +48,9 @@
   <text x="764" y="164" class="t-dim" font-size="9" text-anchor="end" letter-spacing="1">green = above avg · red = below</text>
 
   <!-- avg baseline -->
-  <line x1="56" y1="231" x2="764" y2="231"
+  <line x1="56" y1="232" x2="764" y2="232"
         stroke="#388bfd" stroke-width="1" stroke-dasharray="3 4" opacity="0.8"/>
-  <text x="52" y="235" fill="#388bfd" font-size="9"
+  <text x="52" y="236" fill="#388bfd" font-size="9"
         text-anchor="end" opacity="0.9">avg</text>
 
   <line x1="56" y1="330" x2="764" y2="330"
@@ -65,12 +65,12 @@
 <line x1="56" y1="180" x2="764" y2="180" stroke="#21262d" stroke-width="1" opacity="0.4"/>
 <text x="52" y="184" class="t-dim" font-size="10" text-anchor="end">118</text>
 
-  <rect x="58.6" y="276" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="276" to="222" dur="0.28s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="108" dur="0.28s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
-<rect x="72.2" y="217" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="217" to="213" dur="0.28s" begin="0.018s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="9" dur="0.28s" begin="0.018s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
-<rect x="85.8" y="204" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="204" to="191" dur="0.28s" begin="0.036s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="26" dur="0.28s" begin="0.036s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
-<line x1="99.4" y1="206" x2="107.9" y2="206" stroke="#30363d" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
-<rect x="113.0" y="243" width="8.4" height="0" fill="#f85149" rx="1" opacity="0.85"><animate attributeName="y" from="243" to="206" dur="0.28s" begin="0.072s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="74" dur="0.28s" begin="0.072s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
-<rect x="126.7" y="214" width="8.4" height="0" fill="#f85149" rx="1" opacity="0.85"><animate attributeName="y" from="214" to="214" dur="0.28s" begin="0.09s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="2" dur="0.28s" begin="0.09s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+  <rect x="58.6" y="283" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="283" to="236" dur="0.28s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="94" dur="0.28s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<rect x="72.2" y="224" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="224" to="213" dur="0.28s" begin="0.018s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="23" dur="0.28s" begin="0.018s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<rect x="85.8" y="207" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="207" to="191" dur="0.28s" begin="0.036s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="32" dur="0.28s" begin="0.036s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<line x1="99.4" y1="208" x2="107.9" y2="208" stroke="#30363d" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+<rect x="113.0" y="244" width="8.4" height="0" fill="#f85149" rx="1" opacity="0.85"><animate attributeName="y" from="244" to="208" dur="0.28s" begin="0.072s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="72" dur="0.28s" begin="0.072s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
+<rect x="126.7" y="215" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="215" to="215" dur="0.28s" begin="0.09s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="2" dur="0.28s" begin="0.09s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
 <rect x="140.3" y="224" width="8.4" height="0" fill="#f85149" rx="1" opacity="0.85"><animate attributeName="y" from="224" to="212" dur="0.28s" begin="0.108s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="24" dur="0.28s" begin="0.108s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
 <rect x="153.9" y="263" width="8.4" height="0" fill="#f85149" rx="1" opacity="0.85"><animate attributeName="y" from="263" to="217" dur="0.28s" begin="0.126s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="92" dur="0.28s" begin="0.126s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
 <rect x="167.5" y="230" width="8.4" height="0" fill="#3fb950" rx="1" opacity="0.85"><animate attributeName="y" from="230" to="218" dur="0.28s" begin="0.144s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/><animate attributeName="height" from="0" to="24" dur="0.28s" begin="0.144s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1"/></rect>
@@ -151,22 +151,22 @@
 <text x="36" y="418" class="t-primary" font-size="11">playground</text>
 <rect x="200" y="408" width="540" height="13" rx="3" fill="#388bfd" opacity="0.1"/>
 <rect x="200" y="408" width="540" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
-<text x="748" y="418" class="t-dim" font-size="11">115</text>
+<text x="748" y="418" class="t-dim" font-size="11">109</text>
 <text x="36" y="442" class="t-primary" font-size="11">mencretsu</text>
 <rect x="200" y="432" width="540" height="13" rx="3" fill="#388bfd" opacity="0.1"/>
-<rect x="200" y="432" width="272" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
+<rect x="200" y="432" width="287" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
 <text x="748" y="442" class="t-dim" font-size="11">58</text>
 <text x="36" y="466" class="t-primary" font-size="11">kecoaxx-payment-bot</text>
 <rect x="200" y="456" width="540" height="13" rx="3" fill="#388bfd" opacity="0.1"/>
-<rect x="200" y="456" width="248" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
+<rect x="200" y="456" width="262" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
 <text x="748" y="466" class="t-dim" font-size="11">53</text>
 <text x="36" y="490" class="t-primary" font-size="11">sol-bonding-alert</text>
 <rect x="200" y="480" width="540" height="13" rx="3" fill="#388bfd" opacity="0.1"/>
-<rect x="200" y="480" width="244" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
+<rect x="200" y="480" width="257" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
 <text x="748" y="490" class="t-dim" font-size="11">52</text>
 <text x="36" y="514" class="t-primary" font-size="11">ORCA</text>
 <rect x="200" y="504" width="540" height="13" rx="3" fill="#388bfd" opacity="0.1"/>
-<rect x="200" y="504" width="244" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
+<rect x="200" y="504" width="257" height="13" rx="3" fill="#388bfd" opacity="0.7"/>
 <text x="748" y="514" class="t-dim" font-size="11">52</text>
 
 </svg>
